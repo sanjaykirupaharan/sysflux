@@ -1,7 +1,9 @@
 """Command-line interface for SysFlux."""
 
-import typer
 from typing import Annotated
+
+import typer
+
 from sysflux import __version__
 
 app = typer.Typer(
